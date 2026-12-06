@@ -1,0 +1,14 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+coverage/
+.idea/
+.vscode/
+*.iml
+android/local.properties
+ios/Flutter/.last_build_id
+firebase_options.dart
+.env
